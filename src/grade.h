@@ -31,4 +31,7 @@ void bubble_sort(int a[], int n);
 /* 加分題 B1:計算 sqrt(score) * 10 */
 int curve(int score);
 
+/* 加分題 B5:泡沫排序並回傳交換次數 */
+void bubble_sort_count(int a[], int n, int *swaps);
+
 #endif
