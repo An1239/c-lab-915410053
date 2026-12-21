@@ -4,6 +4,7 @@
  * 一次完成一個 Level,執行 make test 看看過了幾關,再 commit + push。
  */
 #include "grade.h"
+#include <math.h>
 
 /* ===== Level 1:運算 + 迴圈 ===== */
 int sum_scores(int a[], int n)
@@ -98,4 +99,10 @@ void bubble_sort(int a[], int n)
             }
         }
     }
+}
+
+/* ===== 加分題 B1 ===== */
+int curve(int score)
+{
+    return (int)(sqrt(score) * 10);
 }
