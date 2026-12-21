@@ -113,11 +113,18 @@ void bubble_sort_count(int a[], int n, int *swaps)
     *swaps = 0;
 
     for (int i = 0; i < n - 1; i++) {
+        int swapped = 0;
+
         for (int j = 0; j < n - 1 - i; j++) {
             if (a[j] > a[j + 1]) {
                 swap(&a[j], &a[j + 1]);
                 (*swaps)++;
+                swapped = 1;
             }
+        }
+
+        if (!swapped) {
+            break;
         }
     }
 }
